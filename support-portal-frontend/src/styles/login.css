@@ -1,0 +1,106 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:  radial-gradient(circle at 80% 20%, rgba(71, 182, 216, 0.959), transparent 40%),
+                radial-gradient(circle at 20% 70%, rgba(9, 11, 124, 0.81), transparent 40%),
+              #a5b1e6;
+  padding: 24px;
+}
+
+.back-home {
+  position: fixed;
+  top: 20px;
+  left: 24px;
+  font-size: 14px;
+  color: #000000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-home:hover { color: #0f172a; }
+
+.login-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.login-heading {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.login-card label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+  margin-top: 16px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.login-card input:focus { border-color: #94a3b8; background: white; }
+
+.password-field { position: relative; }
+
+.password-field input { padding-right: 40px; }
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 24px;
+  padding: 12px;
+  background: #010712;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-btn:hover { background: #1e293b; }
+
+.register-text {
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 20px;
+}
+
+.register-text a { color: #0f172a; font-weight: 600; text-decoration: none; }

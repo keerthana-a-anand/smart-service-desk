@@ -1,0 +1,11 @@
+Create Support Ticket
+
+To create a support ticket:
+
+1. Login to the portal
+2. Open the Tickets page
+3. Click "New Ticket"
+4. Enter subject and description
+5. Submit the ticket
+
+An agent will respond shortly.
